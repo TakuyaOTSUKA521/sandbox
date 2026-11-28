@@ -6,7 +6,7 @@
 
 ## 反映済
 
-反映先：[中核構想](../ideas/selected.md)、[用途候補](../ideas/candidates.md)、[世界観・前提](../research/future.md)、[事業機会](../research/opportunities.md)、[企画書の骨子](../proposal/proposal.md)。原文は以下に保存する。
+反映先：[中核構想](../ideas/selected.md)、[用途候補](../ideas/candidates.md)、[世界観・前提](../research/future.md)、[事業機会](../research/opportunities.md)、[1121用企画書・保存版](../proposal/1121_proposal.md)。原文は以下に保存する。
 
 "Software-Defined Structure composed by many drones"：多数のフレームとジョイントを備えた小型ドローン(cm~umスケール)とその統制ソフトウェアを提供する．不動産業者やイベント事業者が，日や時間によって異なる構造物(平日:オフィスビル→休日:遊園地，浮遊する広場など)を建てるために購入する．
 
@@ -14,3 +14,18 @@
 
 ジョイント部分でバネ定数や電気抵抗を操作することで総体としての物性を自由に持つことができる．
 
+
+## 後期発表PDFの反映履歴（2026-11-28）
+
+参照：[国戦6班 後期発表.pdf](国戦6班　後期発表.pdf)。外部事実の根拠と構想資料は区別する。
+
+| PDFの箇所 | 反映内容 | 対応ID・反映先 |
+| --- | --- | --- |
+| p.4 | 用途転換と継続的な更新の2本柱 | T01：selected、future、1128企画書 |
+| p.1〜3 | 更新負担・IoT・ハードによる制約。更新周期と製品日付は採否を記録 | T02・T11：future、sources、1128企画書 |
+| p.4 | 主構想をcm〜mm級に統一 | T03：selected、future、1128企画書 |
+| p.6 | 単独企業中心から日本企業群へ整理 | T04：companies、1128企画書 |
+| p.4 | 目下の既存需要／未来の創出需要に整理。介護は凍結 | T06：opportunities、candidates、selected、1128企画書 |
+| p.4・8 | 一晩・維持容易・自由な音響・地震時の分解の主張範囲を整理 | T10：future、1128企画書 |
+
+T05・T07〜09は保留。[全IDと状態](update-tasks.md)を参照。1121用企画書は今回編集していない。

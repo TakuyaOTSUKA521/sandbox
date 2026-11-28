@@ -1,6 +1,14 @@
 # 出典管理
 
-構想は [元アイディア](../ref/IDEA.md) を基に整理している。イベント設営の負担と企業比較について、以下の公開資料を参照した。
+構想は [元アイディアと反映履歴](../ref/IDEA.md) および後期発表PDFを基に整理している。Rは構想資料、Sは外部資料を示す。構想資料だけを外部事実の根拠には用いない。
+
+## 構想資料
+
+| ID | 資料 | 参照日 | 反映内容と限界 |
+| --- | --- | --- | --- |
+| R01 | [国戦6班 後期発表.pdf](../ref/国戦6班　後期発表.pdf)／6班・全8ページ、発表日記載なし | 2026-11-28 | p.1〜3：未来予測、p.4：2本柱・cm/mm・需要区分、p.6：企業群、p.7：壁と試算、p.8：追加案。構想・目標の資料であり、技術・採算・需要の実証ではない |
+
+今回の反映・保留の状態は [T01〜T11](../ref/update-tasks.md) を参照。1121用企画書は保存版として変更しない。
 
 ## 記録形式
 
@@ -48,3 +56,35 @@
 | S17 | [西新宿地区まちづくり指針](https://www.city.shinjuku.lg.jp/content/000367273.pdf) | 新宿区／2021年策定 | 超高層ビル街区のにぎわい等の課題 | 将来の来街者数・本事業への支払意思を示さない |
 | S18 | [西新宿地区のまちづくり](https://www.city.shinjuku.lg.jp/kusei/toshikei01_000001_00048.html) | 新宿区／更新日未確認 | 公共空間・公開空地の一体的活用、超高層ビルの機能更新を見据えた検討 | 本構想は既存の再整備計画とは別の思考実験 |
 | S19 | [World Cities Report 2024: Cities and Climate Action](https://unhabitat.org/knowledge/publications/world-cities-report-2024-cities-and-climate-action) | UN-Habitat／2024年 | 都市化・気候変動に対応する都市計画と強靱なインフラの必要性 | ドローン構造物の環境効果・採算性は評価していない |
+
+## 既存本文にある出典の追加登録（T11）
+
+2026-11-28に一覧へ登録。確認方法・取得状況は各行に記録する。
+
+| ID | 資料名・URL | 発行主体・時期 | 裏付ける記述 | 確認状況・根拠の限界 |
+| --- | --- | --- | --- | --- |
+| S20 | [人口統計資料集2025 表2-7](https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2025/T02-07.files/sheet001.htm)、[2026 表2-8](https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2026/T02-08.files/sheet001.htm) | 国立社会保障・人口問題研究所／2025・2026年版 | 2050年の総人口104,686千人、65歳以上38,878千人、割合37.1％ | 本文確認。推計条件に基づく将来値で確定した人口ではない |
+| S21 | [国土の管理構想について](https://www.mlit.go.jp/kokudoseisaku/content/001964753.pdf) | 国土交通省国土政策局／2025年10月 | 全国・東京都等の2020年と2050年の人口推計、地域差 | PDF本文確認。人口の推計でありオフィス需要・土地収益の予測ではない |
+| S22 | [Japan Office Occupier Survey 2025](https://cms.cbre.co.jp/insights/reports/japan-office-occupier-survey-2025) | CBRE／2025年12月18日、2025年7月調査 | 企業のオフィス環境投資と、従業員の出社頻度を減らしたい意向の併存 | 概要本文確認。調査対象・時点の結果で2050年の予測ではない |
+| S23 | [World Cities in 2025](https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_data-booklet_world_cities_in_2025.pdf) | UN DESA Population Division／2025年 | 既存企画書のcities人口の2025年・2050年推計の引用元 | 既存本文から登録。今回の取得は403で失敗し数値の再確認はできていない。citiesとurban areasの定義を混同しない。新しい推論には使わない |
+
+## PDFを受けた未来予測・企業群の出典（T02・T04・T11）
+
+参照日は2026-11-28。各社の事業と、こちらの担当案・将来構想は区別する。
+
+| ID | 資料名・URL | 発行主体・時期 | 裏付ける記述 | 確認状況・根拠の限界 |
+| --- | --- | --- | --- | --- |
+| S24 | [社会資本の老朽化の現状と将来](https://www.mlit.go.jp/sogoseisaku/maintenance/02research/02_01.html) | 国土交通省／更新日未確認、2023・2030・2040年の比較を掲載 | 高度成長期の集中的な整備と一斉の老朽化、戦略的な維持管理・更新の必要性 | 本文確認。50年は便宜的な経過年数の区分で、寿命・一律の更新周期ではない。土木統計をビルや設備へ転用しない |
+| S25 | [SwitchBot ボット](https://www.switchbot.jp/products/switchbot-bot)、[ハブについて](https://support.switch-bot.com/hc/ja/articles/7257579858455-SwitchBot%E3%83%8F%E3%83%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) | SwitchBot／公開日未確認 | 既存スイッチへの外付け操作、ハブを介した遠隔操作と機器連携 | 公式製品・サポート本文確認。設備のIoTの実例で、建物構造のロボット化の実証ではない |
+| S26 | [「モビリティDX戦略」を策定しました](https://www.meti.go.jp/press/2024/05/20240524005/20240524005.html) | 経済産業省／2024年5月24日 | SDVを通信によって自動車の機能を継続的に更新し、新たな価値を実現する車として説明 | 公式ページの検索結果本文で説明を確認。ページ直接取得は403。車の機能更新と建物の物理的な更新の同一性は示さない |
+| S27 | [事業紹介](https://www.jreast.co.jp/company/business_strategy/business/) | JR東日本／公開日未確認 | 運輸・不動産ホテル・建設などの事業 | 本文確認。駅周辺等の都市運営担当は本提案の仮説。参画・導入意向は未確認 |
+| S28 | [事業トピックス](https://www.seibuholdings.co.jp/ir/management/topics/) | 西武ホールディングス／更新日未確認 | 不動産、ホテル・レジャー、都市交通・沿線を中心とする事業 | 本文確認。西武鉄道単独とグループ全体の能力を区別する。参画・導入意向は未確認 |
+| S29 | [ソニーグループについて](https://www.sony.com/ja/SonyInfo/CorporateInfo/) | ソニーグループ／更新日未確認 | 音楽・映画・エンタメ技術等の事業 | 本文確認。ドローン製造や音響可変構造の実績を示す根拠にはしない。グループと個別会社の担当は未確定 |
+| S30 | [Apple、iPhone 17を発表](https://www.apple.com/jp/newsroom/2025/09/apple-debuts-iphone-17/) | Apple／2025年9月9日 | PDFにあるiPhone 17の発表日 | 公式発表を検索結果で確認。年次の新製品発表を建物の更新需要の根拠にしない |
+| S31 | [Apple、iPhone 18 ProとiPhone 18 Pro Maxを発表](https://www.apple.com/jp/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/) | Apple／2026年9月9日 | PDFの2026年の製品名・発表日の照合 | 公式発表・公式アーカイブを検索結果で確認。「iPhone 18」と「18 Pro / Pro Max」を区別する。PDFの全歴代モデルの日付までは再検証していない |
+
+## PDF内の根拠・表現の採否
+
+- インフラ更新時期表（p.1）：集中整備・一斉老朽化の方向はS24で確認。一律50年の寿命とは扱わない。ビル本体50〜60年、設備30〜35年と対応する更新時期の表は根拠未確認のため本文の確定事実には採用しない。
+- 製品発表日一覧（p.2〜3）：S30・S31で確認した範囲を記録。全件確認済みとはせず、建物需要の論拠として表を転載しない。
+- 「一晩」「維持容易」「自由な音響」「地震時に建物をなくす」（p.4・8）：[future.mdのT10整理](future.md)で目標・仮説・保留案を明示。いずれも実証済みの効果とは扱わない。
