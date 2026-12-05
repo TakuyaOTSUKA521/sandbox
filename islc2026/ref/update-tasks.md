@@ -49,3 +49,14 @@
 - 事業展開：ロードマップ（展示会→学校→足場→仮設住宅→平屋→ビル→VISION：街・工場）に従う。PDFに沿う需要区分（T06の結果）は記録として保持。
 - 反映先：README、selected、candidates、opportunities、companies、IDEA、sources（R03）。
 - 未着手・保留：ソニーを提案先とした「日本・日本企業が取り組む理由と勝ち筋」の再整理、機体の保有・保守・責任分担の再整理は未着手。T05・T07〜09の保留と介護用途の凍結は継続する。
+
+## 調査の記録（2026-12-05）
+
+ユーザー指示により、上記の未着手事項のうち次の1〜4を調査し、出典を[sources.mdのS32〜S81](../research/sources.md)へ登録した。
+
+1. ソニーの関連事業：[companies](../research/companies.md)に反映。Airpeakは販売終了、PS Storeの手数料率はソニー非開示、PS5は自社生産と委託の併用。
+2. 先行例・競合：[opportunities](../research/opportunities.md)に反映。
+3. ロードマップ各段階の課題：[opportunities](../research/opportunities.md)に反映。
+4. 日本・ソニーが取り組む理由：[companies](../research/companies.md)に反映。
+
+調査は既存の課題・先行例の確認であり、需要・技術・採算の実証ではない。T05・T07〜09の保留、介護用途の凍結、企画書への未反映は継続する。機体の保有・保守・責任分担の再整理は未着手。
