@@ -20,6 +20,7 @@
 | [research/companies.md](research/companies.md) | 提案先（ソニー・暫定）と他社の役割案 |
 | [research/opportunities.md](research/opportunities.md) | 用途・顧客・提供価値の整理 |
 | [research/sources.md](research/sources.md) | 調査の出典管理 |
+| [research/estimation.md](research/estimation.md) | 試算の仮定・方法の案（未採用、試算は未実施） |
 | [ideas/candidates.md](ideas/candidates.md) | 用途候補の比較 |
 | [ideas/selected.md](ideas/selected.md) | 中核構想と未決事項 |
 | [proposal/1121_proposal.md](proposal/1121_proposal.md) | 1121用保存版・変更禁止 |
@@ -33,4 +34,4 @@
 - 確認済みの事実には出典を付ける。予測・独自の仮定・未検証事項を区別する。
 - 元アイディアを反映したら、ref/IDEA.mdの「反映済」へ移し、反映先を記録する。
 - 1121用企画書は変更せず、今後の改訂は別ファイルで行う。
-- T05・T07〜09は保留。介護は凍結。再開指示までは具体化しない。
+- T05・T07〜09は保留。介護は凍結。再開指示までは具体化しない。T05は仮定・方法の案のみ記録済み（2026-12-05）で、試算は未実施。
