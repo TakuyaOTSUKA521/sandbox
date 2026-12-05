@@ -10,7 +10,7 @@
 
 事業展開はロードマップ（展示会→学校→足場→仮設住宅→平屋→ビル→VISION：街・工場）に従う。PDFに沿う需要区分（目下／未来）は記録として保持。介護用途は凍結。
 
-提案先は**ソニー単独（暫定）**。ビジネスモデルは①ドローンのファブレス（設計・販売、製造は委託）②構成プログラム（形・間取り・家具・音響など構成全般の記述）を売買するプラットフォームの手数料。2026-12-05決定。調査・構想本文に反映済み、企画書には未反映。
+提案先は**ソニー単独（暫定）**。ビジネスモデルは①ドローンのファブレス（設計・販売、製造は委託）②構成プログラム（形・間取り・家具・音響など構成全般の記述）を売買するプラットフォームの手数料。2026-12-05決定。調査・構想本文と1205用改訂稿に反映済み。
 
 ## 構成
 
@@ -24,7 +24,8 @@
 | [ideas/candidates.md](ideas/candidates.md) | 用途候補の比較 |
 | [ideas/selected.md](ideas/selected.md) | 中核構想と未決事項 |
 | [proposal/1121_proposal.md](proposal/1121_proposal.md) | 1121用保存版・変更禁止 |
-| [proposal/1128_proposal.md](proposal/1128_proposal.md) | 現在の改訂稿 |
+| [proposal/1128_proposal.md](proposal/1128_proposal.md) | 1128用改訂稿（保存） |
+| [proposal/1205_proposal.md](proposal/1205_proposal.md) | 現在の改訂稿（ソニー向け・暫定） |
 | [ref/update-tasks.md](ref/update-tasks.md) | D01〜D11／T01〜T11の反映・保留状況 |
 | assets/ | 図表・画像 |
 | [ref/IDEA.md](ref/IDEA.md) | 元アイディアと反映履歴 |
